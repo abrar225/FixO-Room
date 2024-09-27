@@ -219,19 +219,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 ## License
 
 [MIT](LICENSE) — Copyright (c) 2025 MiniMax
-- [2025-01-10T11:28:02] docs(readme): improve documentation notes and usage guidelines
-- [2025-04-01T17:28:15] style: enhance README formatting and badge definitions
-- [2025-04-08T14:32:34] style: enhance README formatting and badge definitions
-- [2025-04-16T14:01:54] docs(readme): improve documentation notes and usage guidelines
-- [2025-05-18T11:49:35] style: enhance README formatting and badge definitions
-- [2025-07-15T10:39:38] docs(readme): improve documentation notes and usage guidelines
-- [2025-08-03T14:44:21] docs(readme): improve documentation notes and usage guidelines
-- [2025-09-05T20:44:04] style: enhance README formatting and badge definitions
-- [2025-10-10T18:34:36] docs(readme): improve documentation notes and usage guidelines
-- [2025-10-16T15:40:10] docs(readme): improve documentation notes and usage guidelines
-- [2026-03-03T12:42:31] style: enhance README formatting and badge definitions
-- [2026-03-28T19:12:37] style: enhance README formatting and badge definitions
-- [2026-05-18T12:29:49] docs(readme): improve documentation notes and usage guidelines
-- [2026-05-28T16:47:11] style: enhance README formatting and badge definitions
-- [2026-07-13T20:42:36] style: enhance README formatting and badge definitions
-- [2026-07-22T16:49:44] style: enhance README formatting and badge definitions
+<!-- [2024-09-27T18:48:40] docs(readme): update project documentation and overview -->
