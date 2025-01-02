@@ -87,3 +87,4 @@
 - [2026-07-29T13:42:29] refactor: optimize internal helper functions
 - [2026-07-29T18:58:44] fix: correct minor typo in logging output
 - [2025-01-02T16:35:21] chore: update dependencies and environment config
+- [2025-01-02T22:44:31] feat: add utility methods for state management
