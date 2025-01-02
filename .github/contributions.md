@@ -86,3 +86,4 @@
 - [2026-07-28T21:00:42] fix: correct minor typo in logging output
 - [2026-07-29T13:42:29] refactor: optimize internal helper functions
 - [2026-07-29T18:58:44] fix: correct minor typo in logging output
+- [2025-01-02T16:35:21] chore: update dependencies and environment config
