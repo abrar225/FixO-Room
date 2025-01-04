@@ -89,3 +89,4 @@
 - [2025-01-02T16:35:21] chore: update dependencies and environment config
 - [2025-01-02T22:44:31] feat: add utility methods for state management
 - [2025-01-04T11:17:53] chore: update configuration and build scripts
+- [2025-01-04T16:00:47] docs: clarify API usage examples in documentation
