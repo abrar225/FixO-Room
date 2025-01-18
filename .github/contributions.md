@@ -93,3 +93,4 @@
 - [2025-01-08T13:11:10] refactor: clean up unused variables and imports
 - [2025-01-11T14:31:12] style: improve code formatting and comments
 - [2025-01-15T18:46:17] style: improve code formatting and comments
+- [2025-01-18T09:38:27] fix: resolve edge cases in parameter validation
