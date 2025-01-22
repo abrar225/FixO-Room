@@ -98,3 +98,4 @@
 - [2025-01-20T19:59:13] chore: update configuration and build scripts
 - [2025-01-20T21:27:35] style: improve code formatting and comments
 - [2025-01-21T16:56:36] fix: correct minor typo in logging output
+- [2025-01-22T14:15:47] refactor: optimize internal helper functions
