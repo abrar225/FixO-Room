@@ -103,3 +103,4 @@
 - [2025-01-30T15:21:39] fix: correct minor typo in logging output
 - [2025-01-30T16:24:41] test: expand test coverage for utility modules
 - [2025-02-02T09:21:04] fix: resolve edge cases in parameter validation
+- [2025-02-05T09:55:26] feat: add utility methods for state management
