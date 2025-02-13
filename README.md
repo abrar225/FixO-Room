@@ -221,3 +221,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 [MIT](LICENSE) — Copyright (c) 2025 MiniMax
 <!-- [2024-09-27T18:48:40] docs(readme): update project documentation and overview -->
 <!-- [2024-12-16T22:26:25] style: improve formatting and badge alignment -->
+<!-- [2025-02-13T19:38:24] style: improve formatting and badge alignment -->
