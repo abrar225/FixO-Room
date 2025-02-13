@@ -150,3 +150,4 @@
 - [2025-07-09T17:22:33] chore: update dependencies and environment config
 - [2025-07-14T14:07:39] refactor: optimize internal helper functions
 - [2025-07-16T22:23:25] chore: update dependencies and environment config
+- [2025-02-13T18:17:23] refactor: clean up internal module structure and comments
