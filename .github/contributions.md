@@ -110,3 +110,4 @@
 - [2025-02-13T09:26:52] fix: correct minor typo in logging output
 - [2025-02-18T17:37:29] feat: add utility methods for state management
 - [2025-02-24T21:01:31] chore: update dependencies and environment config
+- [2025-02-27T19:24:14] docs: clarify API usage examples in documentation
