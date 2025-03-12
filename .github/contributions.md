@@ -112,3 +112,4 @@
 - [2025-02-24T21:01:31] chore: update dependencies and environment config
 - [2025-02-27T19:24:14] docs: clarify API usage examples in documentation
 - [2025-03-12T19:22:59] refactor: clean up unused variables and imports
+- [2025-03-12T20:14:09] chore: update configuration and build scripts
