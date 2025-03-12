@@ -111,3 +111,4 @@
 - [2025-02-18T17:37:29] feat: add utility methods for state management
 - [2025-02-24T21:01:31] chore: update dependencies and environment config
 - [2025-02-27T19:24:14] docs: clarify API usage examples in documentation
+- [2025-03-12T19:22:59] refactor: clean up unused variables and imports
