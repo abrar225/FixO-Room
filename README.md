@@ -220,3 +220,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 
 [MIT](LICENSE) — Copyright (c) 2025 MiniMax
 - [2025-01-10T11:28:02] docs(readme): improve documentation notes and usage guidelines
+- [2025-04-01T17:28:15] style: enhance README formatting and badge definitions
