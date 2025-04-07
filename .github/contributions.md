@@ -118,3 +118,4 @@
 - [2025-03-24T20:09:21] fix: resolve edge cases in parameter validation
 - [2025-03-28T18:43:50] fix: correct minor typo in logging output
 - [2025-03-31T09:58:08] fix: correct minor typo in logging output
+- [2025-04-07T19:56:46] chore: update dependencies and environment config
