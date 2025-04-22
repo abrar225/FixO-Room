@@ -125,3 +125,4 @@
 - [2025-04-11T09:44:15] fix: correct minor typo in logging output
 - [2025-04-11T18:14:31] docs: clarify API usage examples in documentation
 - [2025-04-21T22:21:47] chore: update dependencies and environment config
+- [2025-04-22T17:28:39] chore: update dependencies and environment config
