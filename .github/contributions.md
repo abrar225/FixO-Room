@@ -126,3 +126,4 @@
 - [2025-04-11T18:14:31] docs: clarify API usage examples in documentation
 - [2025-04-21T22:21:47] chore: update dependencies and environment config
 - [2025-04-22T17:28:39] chore: update dependencies and environment config
+- [2025-04-28T19:23:31] style: improve code formatting and comments
