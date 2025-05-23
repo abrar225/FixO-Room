@@ -133,3 +133,4 @@
 - [2025-05-08T11:22:01] docs: update activity log and documentation
 - [2025-05-12T19:08:10] fix: correct minor typo in logging output
 - [2025-05-12T22:50:23] refactor: optimize internal helper functions
+- [2025-05-23T09:32:42] chore: update dependencies and environment config
