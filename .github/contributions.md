@@ -142,3 +142,4 @@
 - [2025-06-05T15:06:17] refactor: clean up unused variables and imports
 - [2025-06-05T16:20:24] test: expand test coverage for utility modules
 - [2025-06-15T16:56:54] style: improve code formatting and comments
+- [2025-06-26T18:51:20] refactor: optimize internal helper functions
