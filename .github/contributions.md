@@ -144,3 +144,4 @@
 - [2025-06-15T16:56:54] style: improve code formatting and comments
 - [2025-06-26T18:51:20] refactor: optimize internal helper functions
 - [2025-06-26T20:45:26] docs: update activity log and documentation
+- [2025-06-28T15:01:16] refactor: clean up unused variables and imports
