@@ -1,0 +1,1 @@
+- [2025-07-05T16:01:01] ci: refine automated build workflow documentation
