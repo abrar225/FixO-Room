@@ -1,0 +1,1 @@
+- [2025-08-25T19:33:13] chore: update configuration and build scripts
