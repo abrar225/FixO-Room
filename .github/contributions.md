@@ -1,1 +1,2 @@
 - [2025-08-25T19:33:13] chore: update configuration and build scripts
+- [2025-09-01T18:11:41] docs: update activity log and documentation
