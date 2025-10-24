@@ -229,3 +229,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 <!-- [2025-06-10T19:00:34] style: improve formatting and badge alignment -->
 <!-- [2025-09-18T22:07:23] style: improve formatting and badge alignment -->
 <!-- [2025-10-01T19:57:51] style: improve formatting and badge alignment -->
+<!-- [2025-10-24T11:26:05] style: improve formatting and badge alignment -->
