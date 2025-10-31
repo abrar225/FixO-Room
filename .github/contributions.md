@@ -7,3 +7,4 @@
 - [2025-10-24T09:27:33] refactor: clean up unused variables and imports
 - [2025-10-24T12:14:53] style: improve code formatting and comments
 - [2025-10-27T19:33:20] docs: update activity log and documentation
+- [2025-10-31T17:29:31] chore: update dependencies and environment config
