@@ -12,3 +12,4 @@
 - [2025-11-08T20:14:13] refactor: clean up unused variables and imports
 - [2025-11-13T16:22:57] fix: correct minor typo in logging output
 - [2025-11-22T16:30:07] fix: resolve edge cases in parameter validation
+- [2025-11-22T22:04:16] feat: add utility methods for state management
