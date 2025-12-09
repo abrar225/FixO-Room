@@ -14,3 +14,4 @@
 - [2025-11-22T16:30:07] fix: resolve edge cases in parameter validation
 - [2025-11-22T22:04:16] feat: add utility methods for state management
 - [2025-12-02T15:06:10] feat: add utility methods for state management
+- [2025-12-09T14:35:26] docs: clarify API usage examples in documentation
