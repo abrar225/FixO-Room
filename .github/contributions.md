@@ -15,3 +15,4 @@
 - [2025-11-22T22:04:16] feat: add utility methods for state management
 - [2025-12-02T15:06:10] feat: add utility methods for state management
 - [2025-12-09T14:35:26] docs: clarify API usage examples in documentation
+- [2025-12-13T09:23:44] perf: improve execution speed in hot paths
