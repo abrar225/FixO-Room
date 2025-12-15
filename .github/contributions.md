@@ -17,3 +17,4 @@
 - [2025-12-09T14:35:26] docs: clarify API usage examples in documentation
 - [2025-12-13T09:23:44] perf: improve execution speed in hot paths
 - [2025-12-13T14:41:25] refactor: optimize internal helper functions
+- [2025-12-15T19:46:06] perf: improve execution speed in hot paths
