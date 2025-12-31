@@ -25,3 +25,4 @@
 - [2025-12-25T19:02:39] fix: correct minor typo in logging output
 - [2025-12-26T20:39:07] fix: resolve edge cases in parameter validation
 - [2025-12-30T21:35:40] refactor: clean up unused variables and imports
+- [2025-12-31T13:46:24] fix: correct minor typo in logging output
