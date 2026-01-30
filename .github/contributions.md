@@ -31,3 +31,4 @@
 - [2026-01-06T17:15:32] chore: update dependencies and environment config
 - [2026-01-09T18:50:43] chore: update dependencies and environment config
 - [2026-01-14T11:35:45] fix: resolve edge cases in parameter validation
+- [2026-01-30T14:03:55] perf: improve execution speed in hot paths
