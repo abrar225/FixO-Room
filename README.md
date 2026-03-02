@@ -240,3 +240,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 <!-- [2026-02-10T13:48:22] style: improve formatting and badge alignment -->
 <!-- [2026-02-24T17:27:17] docs(readme): update project documentation and overview -->
 <!-- [2026-02-27T15:40:34] docs(readme): update project documentation and overview -->
+<!-- [2026-03-02T20:05:46] style: improve formatting and badge alignment -->
