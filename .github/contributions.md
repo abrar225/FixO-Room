@@ -38,3 +38,4 @@
 - [2026-03-04T10:19:43] refactor: clean up unused variables and imports
 - [2026-03-04T15:08:48] perf: improve execution speed in hot paths
 - [2026-03-05T21:39:43] style: improve code formatting and comments
+- [2026-03-06T19:25:16] docs: clarify API usage examples in documentation
