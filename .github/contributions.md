@@ -46,3 +46,4 @@
 - [2026-04-02T15:24:08] chore: update dependencies and environment config
 - [2026-04-03T12:46:31] fix: correct minor typo in logging output
 - [2026-04-05T13:53:26] refactor: clean up unused variables and imports
+- [2026-04-05T14:56:31] refactor: optimize internal helper functions
