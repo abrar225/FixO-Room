@@ -47,3 +47,4 @@
 - [2026-04-03T12:46:31] fix: correct minor typo in logging output
 - [2026-04-05T13:53:26] refactor: clean up unused variables and imports
 - [2026-04-05T14:56:31] refactor: optimize internal helper functions
+- [2026-04-10T11:53:36] test: expand test coverage for utility modules
