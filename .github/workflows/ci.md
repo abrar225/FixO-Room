@@ -1,3 +1,4 @@
 - [2025-07-05T16:01:01] ci: refine automated build workflow documentation
 - [2026-04-09T13:49:14] ci: refine automated build workflow documentation
 - [2026-04-13T19:41:43] ci: refine automated build workflow documentation
+- [2026-05-23T18:20:42] ci: refine automated build workflow documentation
