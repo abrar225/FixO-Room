@@ -56,3 +56,4 @@
 - [2026-04-28T20:50:01] feat: add utility methods for state management
 - [2026-04-30T17:34:47] docs: clarify API usage examples in documentation
 - [2026-05-13T12:48:16] docs: update activity log and documentation
+- [2026-05-24T09:36:12] chore: update configuration and build scripts
