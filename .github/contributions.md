@@ -60,3 +60,4 @@
 - [2026-05-24T16:31:50] docs: update activity log and documentation
 - [2026-05-24T17:37:04] docs: clarify API usage examples in documentation
 - [2026-05-24T22:40:15] chore: update configuration and build scripts
+- [2026-05-25T14:18:19] refactor: optimize internal helper functions
