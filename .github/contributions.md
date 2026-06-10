@@ -68,3 +68,4 @@
 - [2026-06-05T13:45:28] feat: add utility methods for state management
 - [2026-06-08T22:13:39] feat: add utility methods for state management
 - [2026-06-09T11:39:03] docs: clarify API usage examples in documentation
+- [2026-06-10T10:28:06] refactor: clean up unused variables and imports
