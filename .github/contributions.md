@@ -70,3 +70,4 @@
 - [2026-06-09T11:39:03] docs: clarify API usage examples in documentation
 - [2026-06-10T10:28:06] refactor: clean up unused variables and imports
 - [2026-06-18T09:12:34] docs: update activity log and documentation
+- [2026-06-18T13:14:10] test: expand test coverage for utility modules
