@@ -247,3 +247,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 <!-- [2026-06-10T14:15:43] docs(readme): update project documentation and overview -->
 <!-- [2026-06-13T12:40:45] style: improve formatting and badge alignment -->
 <!-- [2026-06-23T13:39:54] style: improve formatting and badge alignment -->
+<!-- [2026-07-01T13:00:34] style: improve formatting and badge alignment -->
