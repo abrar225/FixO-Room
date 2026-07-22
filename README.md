@@ -234,3 +234,4 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 - [2026-05-18T12:29:49] docs(readme): improve documentation notes and usage guidelines
 - [2026-05-28T16:47:11] style: enhance README formatting and badge definitions
 - [2026-07-13T20:42:36] style: enhance README formatting and badge definitions
+- [2026-07-22T16:49:44] style: enhance README formatting and badge definitions
