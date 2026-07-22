@@ -81,3 +81,4 @@
 - [2026-07-17T18:56:07] style: improve code formatting and comments
 - [2026-07-21T20:30:15] docs: clarify API usage examples in documentation
 - [2026-07-21T21:41:03] chore: update dependencies and environment config
+- [2026-07-22T21:37:33] fix: correct minor typo in logging output
