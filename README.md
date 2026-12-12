@@ -1,3 +1,7 @@
+<img src=".github/project-cover.svg" width="100%" alt="FixO Room · A browser desktop where an agent can interact with apps.">
+
+[Apps](apps/) · [Packages](packages/) · [Upstream](https://github.com/MiniMax-AI/OpenRoom)
+
 > Fork of [MiniMax-AI/OpenRoom](https://github.com/MiniMax-AI/OpenRoom). See the [upstream history](https://github.com/MiniMax-AI/OpenRoom/commits/HEAD/) for the original development work.
 
 # VibeApps
