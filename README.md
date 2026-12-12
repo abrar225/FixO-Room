@@ -1,3 +1,5 @@
+> **Fork** · This repository tracks [the upstream desktop project](https://github.com/abrar225/FixO-Room/network). The documentation below describes the inherited project.
+
 # VibeApps
 
 [中文](./README_zh.md) | English
@@ -219,35 +221,3 @@ We'd love your help. Whether it's fixing a bug, building a new app, or improving
 ## License
 
 [MIT](LICENSE) — Copyright (c) 2025 MiniMax
-<!-- [2024-09-27T18:48:40] docs(readme): update project documentation and overview -->
-<!-- [2024-12-16T22:26:25] style: improve formatting and badge alignment -->
-<!-- [2025-02-13T19:38:24] style: improve formatting and badge alignment -->
-<!-- [2025-03-08T18:22:17] style: improve formatting and badge alignment -->
-<!-- [2025-03-28T16:17:44] docs(readme): update project documentation and overview -->
-<!-- [2025-04-16T22:37:04] style: improve formatting and badge alignment -->
-<!-- [2025-04-29T19:17:19] style: improve formatting and badge alignment -->
-<!-- [2025-06-10T19:00:34] style: improve formatting and badge alignment -->
-<!-- [2025-09-18T22:07:23] style: improve formatting and badge alignment -->
-<!-- [2025-10-01T19:57:51] style: improve formatting and badge alignment -->
-<!-- [2025-10-24T11:26:05] style: improve formatting and badge alignment -->
-<!-- [2025-10-30T19:45:29] docs(readme): update project documentation and overview -->
-<!-- [2025-11-28T11:31:17] docs(readme): update project documentation and overview -->
-<!-- [2025-12-12T14:30:25] docs(readme): update project documentation and overview -->
-<!-- [2025-12-26T12:25:38] style: improve formatting and badge alignment -->
-<!-- [2026-01-15T18:58:10] style: improve formatting and badge alignment -->
-<!-- [2026-01-17T10:26:25] style: improve formatting and badge alignment -->
-<!-- [2026-02-05T10:57:56] docs(readme): update project documentation and overview -->
-<!-- [2026-02-10T13:48:22] style: improve formatting and badge alignment -->
-<!-- [2026-02-24T17:27:17] docs(readme): update project documentation and overview -->
-<!-- [2026-02-27T15:40:34] docs(readme): update project documentation and overview -->
-<!-- [2026-03-02T20:05:46] style: improve formatting and badge alignment -->
-<!-- [2026-04-01T18:50:16] style: improve formatting and badge alignment -->
-<!-- [2026-04-29T10:58:00] style: improve formatting and badge alignment -->
-<!-- [2026-05-27T21:39:19] docs(readme): update project documentation and overview -->
-<!-- [2026-06-10T14:15:43] docs(readme): update project documentation and overview -->
-<!-- [2026-06-13T12:40:45] style: improve formatting and badge alignment -->
-<!-- [2026-06-23T13:39:54] style: improve formatting and badge alignment -->
-<!-- [2026-07-01T13:00:34] style: improve formatting and badge alignment -->
-<!-- [2026-07-07T09:25:24] docs(readme): update project documentation and overview -->
-<!-- [2026-07-17T16:36:45] style: improve formatting and badge alignment -->
-<!-- [2026-08-05T21:49:46] docs(readme): update project documentation and overview -->
