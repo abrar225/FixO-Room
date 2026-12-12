@@ -1,4 +1,4 @@
-> **Fork** · This repository tracks [the upstream desktop project](https://github.com/abrar225/FixO-Room/network). The documentation below describes the inherited project.
+> Fork of [MiniMax-AI/OpenRoom](https://github.com/MiniMax-AI/OpenRoom). See the [upstream history](https://github.com/MiniMax-AI/OpenRoom/commits/HEAD/) for the original development work.
 
 # VibeApps
 
